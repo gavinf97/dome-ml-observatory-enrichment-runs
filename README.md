@@ -1,4 +1,6 @@
-# DOME Observatory enrichment runs (PRIVATE)
+# DOME Observatory enrichment runs (PRIVATE) — `dome-ml-observatory-enrichment-runs`
+
+Named `dome-observatory-enrichment-runs` until 2026-11-20.
 
 **Never make this repository public, and never merge it into a public one.** The `inputs/` hold
 titles and abstracts.
